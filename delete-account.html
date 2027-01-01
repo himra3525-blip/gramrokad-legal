@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="How to delete your GramRokad account and request permanent deletion of associated Firebase cloud data.">
+  <title>Account &amp; Data Deletion | GramRokad</title>
+  <style>
+    :root{color-scheme:light;--ink:#17251f;--muted:#5d6b63;--paper:#f5f7f4;--card:#fff;--line:#e1e8e2;--accent:#176b4b;--soft:#e9f3ed;--warn:#fff6e7;--warnline:#f0dfbd}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:48px 0 64px}.eyebrow{color:var(--accent);font-size:.78rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+    h1{font-size:clamp(2rem,7vw,3.1rem);line-height:1.1;letter-spacing:-.045em;margin:.45rem 0 .7rem}h2{font-size:1.2rem;line-height:1.3;margin:0 0 12px}
+    p{margin:0 0 13px}ol,ul{margin:8px 0 0;padding-left:24px}li{padding:5px 0}.muted{color:var(--muted)}.meta{font-size:.92rem;color:var(--muted)}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,30px);margin:14px 0;box-shadow:0 8px 26px rgba(25,55,38,.035)}
+    .notice{background:var(--warn);border-color:var(--warnline)}a{color:var(--accent);text-underline-offset:3px}.step{display:flex;gap:12px;align-items:flex-start}.num{flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--accent);font-weight:800}
+    .footer{border-top:1px solid var(--line);margin-top:28px;padding-top:20px;color:var(--muted);font-size:.9rem}
+    @media(min-width:700px){.wrap{padding-top:64px}.card{margin:16px 0}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">GramRokad · Account controls</div>
+      <h1>Account &amp; Data Deletion</h1>
+      <p class="meta">For GramRokad: Panchayat Cash Book · Package ID: <code>com.gramrokad.app</code></p>
+      <p class="meta">Effective date: 1 January 2027</p>
+    </header>
+
+    <section class="card">
+      <h2>How to request deletion</h2>
+      <p>You can request permanent deletion of your GramRokad account and its associated Firebase cloud data by following these steps:</p>
+      <div class="step"><span class="num">1</span><div><strong>Sign out of GramRokad.</strong><p class="muted">Open the app and sign out of your Google account.</p></div></div>
+      <div class="step"><span class="num">2</span><div><strong>Clear local app data (optional but recommended).</strong><p class="muted">In your Android device settings, open Apps → GramRokad → Storage and clear the app's data. You may also uninstall the app. This removes data stored on that device; it does not delete cloud data.</p></div></div>
+      <div class="step"><span class="num">3</span><div><strong>Email your deletion request.</strong><p>Send an email to <a href="mailto:thehimanshurao@gmail.com?subject=GramRokad%20Account%20and%20Data%20Deletion">thehimanshurao@gmail.com</a> from your registered Gmail address, or clearly provide the Gmail address registered with GramRokad so we can identify the account.</p></div></div>
+      <div class="step"><span class="num">4</span><div><strong>Allow up to 7 working days.</strong><p class="muted">After verifying the account, we will permanently delete the associated Firebase Firestore records and Firebase Authentication profile within 7 working days.</p></div></div>
+    </section>
+
+    <section class="card">
+      <h2>What will be deleted</h2>
+      <ul>
+        <li>Firestore user records under <code>users/{uid}</code>, including associated GramRokad cloud bookkeeping and ledger data stored in that user's record.</li>
+        <li>The corresponding Firebase Authentication user profile (the account identified by that user ID), including its app-linked Google Sign-In profile information.</li>
+        <li>Other GramRokad cloud data directly associated with that user ID, where applicable.</li>
+      </ul>
+      <p>Deletion is intended to remove the account and its associated cloud records, not merely disable sign-in. Once completed, the deleted cloud records cannot be recovered by GramRokad.</p>
+    </section>
+
+    <section class="card notice">
+      <h2>Important: signing out is not cloud deletion</h2>
+      <p>Signing out or clearing local app data does <strong>not</strong> automatically delete your Firebase account or cloud-synced records. You must email the deletion request to complete permanent cloud deletion.</p>
+      <p>If you want to keep a copy of your bookkeeping records, export them before requesting deletion. After deletion, GramRokad cannot restore the removed cloud data.</p>
+    </section>
+
+    <section class="card">
+      <h2>Subscriptions and Google Play</h2>
+      <p>Deleting your GramRokad account does not necessarily cancel a Google Play subscription. Manage or cancel any active subscription separately in Google Play: open Play Store → profile icon → Payments &amp; subscriptions → Subscriptions. Google Play billing records are managed by Google under its own policies.</p>
+    </section>
+
+    <section class="card">
+      <h2>Need help?</h2>
+      <p>Contact <a href="mailto:thehimanshurao@gmail.com">thehimanshurao@gmail.com</a> with the subject “GramRokad Account and Data Deletion”. Include your registered Gmail address. Do not email your password or verification codes.</p>
+      <p>Read the <a href="privacy.html">Privacy Policy</a>.</p>
+    </section>
+
+    <footer class="footer">© 2027 GramRokad. Account deletion requests are handled within 7 working days after account verification.</footer>
+  </main>
+</body>
+</html>
